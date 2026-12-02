@@ -254,11 +254,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796066311,
-        "narHash": "sha256-eJpMNE/0ncEv/deNrr8wxhF4E/LZqHeDFDOkumUoR8c=",
+        "lastModified": 1796230872,
+        "narHash": "sha256-9a7gXi6n3D0sDrTLAxe7nPuGnORAJLEUD5RdYAnQaIs=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "84b10ba48b25ae0e8a87867684e5f025f550db58",
+        "rev": "143473a3f5ea6e53c3b3160ea2fa1bf0d57c2440",
         "type": "github"
       },
       "original": {
@@ -295,11 +295,11 @@
         "xwayland-satellite-unstable": "xwayland-satellite-unstable"
       },
       "locked": {
-        "lastModified": 1795996529,
-        "narHash": "sha256-ylijm715W8AEEvy8QAZUhtFol2zv80rZ2F4LjjUioyk=",
+        "lastModified": 1796200869,
+        "narHash": "sha256-ldWSjq8TPs4vZYNExfmchfiIlJ9oB9H0q9vSuSKDMrs=",
         "owner": "epireyn",
         "repo": "niri-flake",
-        "rev": "155c82341c41b817e95435c7f3471007a52ce279",
+        "rev": "3b3b5c01a6a59907bccf4261a3097956023e0319",
         "type": "github"
       },
       "original": {
@@ -413,11 +413,11 @@
     },
     "nixpkgs-stable": {
       "locked": {
-        "lastModified": 1795963614,
-        "narHash": "sha256-n1a5xx+EsopmJXtW7iCKm/ZdWxndx4FJT8ZFpGbvkXo=",
+        "lastModified": 1796098639,
+        "narHash": "sha256-1y2szwdr6vwZPJjJIPUh8pK+OFvCTaKpjpRpqIEb+dA=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "9aa1957a97793db1ac0df0b9f6a9d1da286a24f9",
+        "rev": "8c5f4a7eea85fbc561588082cbc4da65305f3cda",
         "type": "github"
       },
       "original": {
@@ -429,11 +429,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1795911899,
-        "narHash": "sha256-SBSMjrMszjivAkz/ppocNu6AF7GIxCeLJvV/V5C1fTg=",
-        "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+        "lastModified": 1796087880,
+        "narHash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4=",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1132319.e713fda5ec9f/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.zst"
       },
       "original": {
         "id": "nixpkgs",
@@ -448,11 +448,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796141241,
-        "narHash": "sha256-/dy4+vIDJw3vw/g/dIyCLZ62/x5Pz6/3PD1dN9BlB1g=",
+        "lastModified": 1796249905,
+        "narHash": "sha256-EtmoBrV80MDrjSHNofgv5KAIebBkzADMNn6M4wpXGAQ=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "91d4a386ed34ca70aeb8f9971bd8cdda9b0e38e9",
+        "rev": "8e65691624d4452d41da3b09dea338a558582ab1",
         "type": "github"
       },
       "original": {
