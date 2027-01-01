@@ -39,6 +39,7 @@ in
           "sysmon"
           "cpu"
           "ram"
+          "nzlov/daily-wallpaper:widget"
         ];
         thickness = 30;
         widget_spacing = 10;
