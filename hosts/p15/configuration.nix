@@ -28,9 +28,4 @@
       position.y = 0;
     };
   };
-
-  hm.programs.noctalia.settings = {
-    bar.monitors = [ "eDP-1" ];
-    notifications.monitors = [ "eDP-1" ];
-  };
 }

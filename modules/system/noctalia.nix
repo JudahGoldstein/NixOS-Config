@@ -13,7 +13,6 @@ in
   hm.programs.noctalia = {
     enable = true;
     settings = {
-      backdrop.enabled = true;
       bar.default = {
         capsule = true;
         center = [
@@ -43,6 +42,9 @@ in
         ];
         thickness = 30;
         widget_spacing = 10;
+      };
+      notification = {
+        history_retention_hours = 168;
       };
       calendar = {
         enabled = true;
@@ -111,22 +113,24 @@ in
         ];
       };
       theme = {
+        source = "custom";
+        custom_palette = "stylix";
         templates = {
           enable_builtin_templates = false;
           enable_community_templates = false;
         };
-        source = "custom";
-        custom_palette = "stylix";
       };
       wallpaper.enabled = false;
+      backdrop.enabled = false;
+      plugins = {
+        enabled = [ "nzlov/daily-wallpaper" ];
+      };
       widget = {
         battery.display_mode = "graphic";
         brightness.show_label = false;
         control-center.glyph = "north-star";
-        cpu.display = "graph";
         date.format = "{:%A, %Y-%m-%d}";
         network.show_label = false;
-        ram.display = "graph";
         sysmon = {
           stat = "cpu_temp";
           show_glyph = false;
